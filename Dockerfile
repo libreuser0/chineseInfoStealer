@@ -1,4 +1,4 @@
-FROM gcc:14-bookworm AS build
+FROM gcc:15-bookworm AS build
 
 WORKDIR /src
 
