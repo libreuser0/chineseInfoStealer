@@ -33,3 +33,8 @@ All contributions are welcome. Add random prompts, improve the malware experienc
 ## CNN talks about this malware. 
 This haunts their dreams. The most dangerous Chinese infostealer. They will see this and call for GitHub to be shut down. Or require ID verification.
 Something like that.
+
+## AI Disclosure
+AI was only used in the creation of CONTRIBUTIONS.md (for irony purposes).
+Honestly, if you can't make your own jokes when contributing, don't contribute. 
+Please don't use AI on this project.
