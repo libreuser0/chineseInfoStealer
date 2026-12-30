@@ -16,7 +16,7 @@ int main(int argc, char *argv[]) // get ready for absolute pwnage
         if (strcmp(argv[1], "--version") == 0) {
             printf("CCP Chinese Infostealer v1.0.0\n");
             printf("Copyright (C) 2026 Chinese Communist Party contributors\n");
-            printf("Licensed under GNU GPL v3 or later.\n");
+            printf("Licensed under GNU AGPL v3 or later.\n");
             return 0;
         }
         if (strcmp(argv[1], "--help") == 0) {
