@@ -6,7 +6,7 @@
 #define RED     "\033[1;31m"
 #define GREEN   "\033[1;32m"
 #define RESET   "\033[0m"
-#define DELAY   2
+#define DELAY   2000000
 
 int main(int argc, char *argv[]) // get ready for absolute pwnage
 {
@@ -24,19 +24,19 @@ int main(int argc, char *argv[]) // get ready for absolute pwnage
         }
     }
     printf(RED "[INFO] Injecting infostealer..\n" RESET);
-    sleep(DELAY);
+    usleep(DELAY);
     printf("[INFO] Running malware...\n");
-    sleep(DELAY*0.5);
+    usleep(DELAY*0.5);
     printf("[INFO] Installing Trojan Horse... (Danger!!!)\n");
-    sleep(DELAY);
+    usleep(DELAY);
     printf("[INFO] Running Trojan Horse...\n");
     printf("[INFO] Success (0.01ms).\n");
-    sleep(DELAY*0.21);
+    usleep(DELAY*0.21);
     printf("[INFO] Configuring cryptojacker!\n");
     printf("[INFO] Sucess (0.2ms).\nInjecting into mainframe...\n");
-    sleep(DELAY*0.4);
+    usleep(DELAY*0.4);
     printf(RED "[INFO] Mainframe sucessfully hacked.\n");
-    sleep(DELAY);
+    usleep(DELAY);
     printf(GREEN "[SUCCESS] You have been hacked by the rat!\nWe are a Chinese Malware, based in China.\nPeople like you keep our malware going. Contribute on our github!\n");
     printf("----Helpful Links----\nLearn about infostealers: https://badge.socket.dev/glossary/infostealer\nContribute: https://github.com/CCP/chineseInfostealer\n");
     
