@@ -39,7 +39,7 @@ int main(int argc, char *argv[]) // get ready for absolute pwnage
     printf(RED "[INFO] Mainframe sucessfully hacked.\n");
     usleep(DELAY);
     printf(GREEN "[SUCCESS] You have been hacked by the rat!\nWe are a Chinese Malware, based in China.\nPeople like you keep our malware going. Contribute on our github!\n");
-    printf("----Helpful Links----\nLearn about infostealers: https://badge.socket.dev/glossary/infostealer\nContribute: https://github.com/CCP/chineseInfostealer\n");
+    printf("----Helpful Links----\nLearn about infostealers: https://badge.socket.dev/glossary/infostealer\nContribute: https://github.com/libreuser0/chineseInfoStealer\n");
     
     return 0;
 }
