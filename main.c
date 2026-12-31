@@ -51,7 +51,7 @@ int main(int argc, char *argv[]) // get ready for absolute pwnage
         return 11;
     }
     int fd = open("/tmp/PERSISTENCE.file", O_WRONLY | O_CREAT | O_EXCL, 0600); // add persistence later
-    if (fd >= 0) close(fd);
+    if (fd >= 0) close(fd); //                                                    ^^^^^^^^^^^^^^^^^^^^^ - Persistence added, please remove unneccessary comment.
     printf("Successfully installed persistence (If you are a researcher, find it at /tmp/PERSISTENCE.file)\n");
     printf("Are you sure you would like to run this malware? [y/n] ");
     fflush(stdin);
